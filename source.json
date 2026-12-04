@@ -17,7 +17,17 @@
       "tintColor": "#6B34DB",
       "category": "developer",
       "screenshots": [],
-      "versions": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-04T17:03:01Z",
+          "localizedDescription": "Primera versión",
+          "downloadURL": "https://github.com/rbc33/ArtexClient/releases/download/v1.0.0/com.rbc33.artex.ipa",
+          "size": 315063,
+          "minOSVersion": "17.0"
+        }
+      ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -27,7 +37,12 @@
           "NSPhotoLibraryUsageDescription": "Para adjuntar capturas y evidencias.",
           "NSMicrophoneUsageDescription": "Para la entrada de voz si la web de ARTEX la usa."
         }
-      }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-04T17:03:01Z",
+      "versionDescription": "Primera versión",
+      "downloadURL": "https://github.com/rbc33/ArtexClient/releases/download/v1.0.0/com.rbc33.artex.ipa",
+      "size": 315063
     }
   ],
   "news": []
