@@ -1,0 +1,34 @@
+{
+  "name": "ARTEX Client",
+  "identifier": "com.rbc33.artex.source",
+  "subtitle": "Cliente de ARTEX para SideStore",
+  "description": "Cliente iOS para ARTEX self-hosted.",
+  "iconURL": "https://raw.githubusercontent.com/rbc33/ArtexClient/main/icon.png",
+  "website": "https://github.com/rbc33/ArtexClient",
+  "tintColor": "#6B34DB",
+  "apps": [
+    {
+      "name": "ARTEX",
+      "bundleIdentifier": "com.rbc33.artex",
+      "developerName": "rbc33",
+      "subtitle": "Tu plataforma de pentesting self-hosted en el iPhone",
+      "localizedDescription": "Cliente nativo para ARTEX corriendo en tu propio servidor (Tailscale). Sesión persistente, Face ID, descargas de informes y enlaces externos en Safari.",
+      "iconURL": "https://raw.githubusercontent.com/rbc33/ArtexClient/main/icon.png",
+      "tintColor": "#6B34DB",
+      "category": "developer",
+      "screenshots": [],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Usa Face ID para desbloquear ARTEX.",
+          "NSLocalNetworkUsageDescription": "ARTEX se conecta a tu servidor en la red local o Tailscale.",
+          "NSCameraUsageDescription": "Para adjuntar capturas y evidencias.",
+          "NSPhotoLibraryUsageDescription": "Para adjuntar capturas y evidencias.",
+          "NSMicrophoneUsageDescription": "Para la entrada de voz si la web de ARTEX la usa."
+        }
+      }
+    }
+  ],
+  "news": []
+}
