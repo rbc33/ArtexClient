@@ -6,6 +6,11 @@ struct ArtexApp: App {
     @StateObject private var lock = LockManager()
     @Environment(\.scenePhase) private var scenePhase
 
+    init() {
+        // Sin "agitar para deshacer": la sacudida queda solo para abrir los ajustes
+        UIApplication.shared.applicationSupportsShakeToEdit = false
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
