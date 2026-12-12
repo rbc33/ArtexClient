@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-12T17:01:25Z",
+          "localizedDescription": "Agitar abre los ajustes aunque hayas escrito texto",
+          "downloadURL": "https://github.com/rbc33/ArtexClient/releases/download/v1.0.1/com.rbc33.artex.ipa",
+          "size": 315159,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-04T17:03:01Z",
@@ -38,11 +47,11 @@
           "NSMicrophoneUsageDescription": "Para la entrada de voz si la web de ARTEX la usa."
         }
       },
-      "version": "1.0.0",
-      "versionDate": "2026-12-04T17:03:01Z",
-      "versionDescription": "Primera versión",
-      "downloadURL": "https://github.com/rbc33/ArtexClient/releases/download/v1.0.0/com.rbc33.artex.ipa",
-      "size": 315063
+      "version": "1.0.1",
+      "versionDate": "2026-12-12T17:01:25Z",
+      "versionDescription": "Agitar abre los ajustes aunque hayas escrito texto",
+      "downloadURL": "https://github.com/rbc33/ArtexClient/releases/download/v1.0.1/com.rbc33.artex.ipa",
+      "size": 315159
     }
   ],
   "news": []
